@@ -1,0 +1,215 @@
+/* Стили для информационных страниц */
+.page-content {
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 40px 20px;
+}
+
+.page-content h1 {
+    font-size: 2.5rem;
+    color: var(--text-color);
+    margin-bottom: 30px;
+    text-align: center;
+    border-bottom: 3px solid var(--secondary-color);
+    padding-bottom: 10px;
+}
+
+/* Стили для разделов доставки */
+.delivery-info {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+    gap: 30px;
+    margin-top: 40px;
+}
+
+.delivery-section {
+    background: rgba(255, 255, 255, 0.06);
+    border: 1px solid rgba(255, 255, 255, 0.1);
+    border-radius: 10px;
+    padding: 20px;
+    box-shadow: 0 2px 10px rgba(0, 0, 0, 0.25);
+}
+
+.delivery-section h2 {
+    color: var(--secondary-color);
+    margin-bottom: 20px;
+    font-size: 1.5rem;
+}
+
+.delivery-section ul {
+    list-style: none;
+    padding: 0;
+}
+
+.delivery-section li {
+    margin-bottom: 15px;
+    padding-left: 25px;
+    position: relative;
+}
+
+.delivery-section li::before {
+    content: "•";
+    color: var(--secondary-color);
+    font-size: 20px;
+    position: absolute;
+    left: 0;
+    top: 5px;
+}
+
+/* Стили для разделов оплаты */
+.payment-info {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+    gap: 30px;
+    margin-top: 40px;
+}
+
+.payment-section {
+    background: rgba(255, 255, 255, 0.06);
+    border: 1px solid rgba(255, 255, 255, 0.1);
+    border-radius: 10px;
+    padding: 20px;
+    box-shadow: 0 2px 10px rgba(0, 0, 0, 0.25);
+}
+
+.payment-section h2 {
+    color: var(--secondary-color);
+    margin-bottom: 20px;
+    font-size: 1.5rem;
+}
+
+.payment-section ul {
+    list-style: none;
+    padding: 0;
+}
+
+.payment-section li {
+    margin-bottom: 15px;
+    padding-left: 25px;
+    position: relative;
+}
+
+.payment-section li::before {
+    content: "•";
+    color: var(--secondary-color);
+    font-size: 20px;
+    position: absolute;
+    left: 0;
+    top: 5px;
+}
+
+/* Стили для FAQ */
+.faq-section {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+    gap: 30px;
+    margin-top: 40px;
+}
+
+.faq-item {
+    background: rgba(255, 255, 255, 0.06);
+    border: 1px solid rgba(255, 255, 255, 0.1);
+    border-radius: 10px;
+    padding: 20px;
+    box-shadow: 0 2px 10px rgba(0, 0, 0, 0.25);
+    transition: transform 0.3s ease;
+}
+
+.faq-item:hover {
+    transform: translateY(-5px);
+}
+
+.faq-item h3 {
+    color: var(--secondary-color);
+    margin-bottom: 15px;
+    font-size: 1.25rem;
+    border-bottom: 2px solid var(--secondary-color);
+    padding-bottom: 10px;
+}
+
+/* Стили для политики конфиденциальности */
+.privacy-section {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+    gap: 30px;
+    margin-top: 40px;
+}
+
+.privacy-item {
+    background: rgba(255, 255, 255, 0.06);
+    border: 1px solid rgba(255, 255, 255, 0.1);
+    border-radius: 10px;
+    padding: 20px;
+    box-shadow: 0 2px 10px rgba(0, 0, 0, 0.25);
+}
+
+.privacy-item h3 {
+    color: var(--secondary-color);
+    margin-bottom: 15px;
+    font-size: 1.25rem;
+    border-bottom: 2px solid var(--secondary-color);
+    padding-bottom: 10px;
+}
+
+.privacy-item ul {
+    list-style: none;
+    padding: 0;
+}
+
+.privacy-item li {
+    margin-bottom: 10px;
+    padding-left: 25px;
+    position: relative;
+}
+
+.privacy-item li::before {
+    content: "•";
+    color: var(--secondary-color);
+    font-size: 20px;
+    position: absolute;
+    left: 0;
+    top: 5px;
+}
+
+/* Общие стили для всех информационных страниц */
+.page-content h3 {
+    color: var(--text-color);
+    margin-bottom: 15px;
+    font-size: 1.2rem;
+}
+
+.page-content p {
+    margin-bottom: 15px;
+    line-height: 1.6;
+    color: var(--muted);
+}
+
+.page-content ul {
+    margin-bottom: 20px;
+}
+
+.page-content li {
+    margin-bottom: 10px;
+}
+
+/* Адаптивные стили */
+@media (max-width: 768px) {
+    .page-content {
+        padding: 20px 10px;
+    }
+
+    .page-content h1 {
+        font-size: 2rem;
+    }
+
+    .delivery-info,
+    .payment-info,
+    .faq-section,
+    .privacy-section {
+        grid-template-columns: 1fr;
+    }
+
+    .faq-item {
+        margin-bottom: 20px;
+    }
+}

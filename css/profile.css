@@ -1,0 +1,294 @@
+.profile-container {
+    display: flex;
+    max-width: 1200px;
+    margin: 4rem auto;
+    padding: 2rem;
+    gap: 16px;
+}
+
+.profile-sidebar {
+    width: 250px;
+    min-width: 180px;
+    max-width: 100%;
+    margin-right: 2rem;
+    background: rgba(255, 255, 255, 0.05);
+    border: 1px solid rgba(255, 255, 255, 0.1);
+    border-radius: 18px;
+    box-shadow: 0 18px 50px rgba(0,0,0,0.25);
+    padding: 1.5rem 1rem 2rem 1rem;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    transition: width 0.3s, margin 0.3s, padding 0.3s;
+    backdrop-filter: blur(16px);
+    -webkit-backdrop-filter: blur(16px);
+}
+
+.profile-header {
+    width: 100%;
+    text-align: center;
+    margin-bottom: 2rem;
+    padding: 1rem;
+    background: rgba(255, 255, 255, 0.06);
+    border: 1px solid rgba(255, 255, 255, 0.1);
+    border-radius: 16px;
+    box-shadow: 0 18px 50px rgba(0,0,0,0.18);
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 0.7rem;
+}
+
+.avatar-upload-label {
+    cursor: pointer;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    position: relative;
+}
+
+.avatar-upload-label:hover .avatar-upload-text {
+    opacity: 1;
+}
+
+.avatar-upload-text {
+    display: block;
+    font-size: 0.9rem;
+    color: var(--secondary-color, #3498db);
+    margin-top: 0.3rem;
+    opacity: 0.7;
+    transition: opacity 0.2s;
+}
+
+#profile-avatar {
+    transition: box-shadow 0.2s;
+    border: 2px solid rgba(255,255,255,0.12);
+}
+
+.avatar-upload-text {
+    color: rgba(10, 132, 255, 1);
+    opacity: 0.7;
+}
+
+@media (max-width: 768px) {
+    .profile-header {
+        flex-direction: row;
+        gap: 1rem;
+        justify-content: flex-start;
+        align-items: center;
+        padding: 0.7rem;
+    }
+    .avatar-upload-label {
+        margin-bottom: 0;
+    }
+    #profile-avatar {
+        width: 56px;
+        height: 56px;
+    }
+}
+@media (max-width: 500px) {
+    .profile-header {
+        flex-direction: column;
+        gap: 0.5rem;
+        padding: 0.4rem;
+    }
+    #profile-avatar {
+        width: 42px;
+        height: 42px;
+    }
+}
+
+.profile-avatar {
+    width: 100px;
+    height: 100px;
+    border-radius: 50%;
+    margin-bottom: 1rem;
+}
+
+.profile-nav {
+    background: rgba(255, 255, 255, 0.05);
+    border: 1px solid rgba(255, 255, 255, 0.1);
+    border-radius: 16px;
+    box-shadow: 0 18px 50px rgba(0,0,0,0.2);
+    width: 100%;
+    max-width: 100%;
+    overflow-x: auto;
+    box-sizing: border-box;
+    display: flex;
+    flex-direction: column;
+    align-items: stretch;
+    backdrop-filter: blur(16px);
+    -webkit-backdrop-filter: blur(16px);
+}
+
+.profile-nav a {
+    word-break: break-word;
+    white-space: normal;
+    min-width: 0;
+}
+
+@media (max-width: 768px) {
+    .profile-nav {
+        flex-direction: row;
+        justify-content: flex-start;
+        align-items: stretch;
+        gap: 0.5rem;
+        overflow-x: auto;
+        padding: 0.3rem 0;
+    }
+    .profile-nav a {
+        flex: 1 0 auto;
+        min-width: 80px;
+        text-align: center;
+        padding: 0.7rem 0.5rem;
+        font-size: 0.98rem;
+        white-space: nowrap;
+    }
+}
+
+@media (max-width: 500px) {
+    .profile-nav {
+        flex-direction: column;
+        gap: 0.2rem;
+        overflow-x: visible;
+        padding: 0.2rem 0;
+    }
+    .profile-nav a {
+        white-space: normal;
+        font-size: 0.95rem;
+        padding: 0.6rem 0.4rem;
+    }
+}
+
+.profile-nav a {
+    display: block;
+    padding: 1rem;
+    color: rgba(255, 255, 255, 0.86);
+    text-decoration: none;
+    transition: background-color 0.3s ease;
+}
+
+.profile-nav a:hover,
+.profile-nav a.active {
+    background-color: rgb(255 255 255 / 3%);
+    border-radius: 12px;
+    color: rgba(10, 132, 255, 1);
+}
+
+.profile-nav i {
+    margin-right: 0.5rem;
+}
+
+.profile-content {
+    flex: 1;
+}
+
+.profile-section {
+    background: rgba(255, 255, 255, 0.05);
+    border: 1px solid rgba(255, 255, 255, 0.1);
+    border-radius: 18px;
+    padding: 2rem;
+    margin-bottom: 2rem;
+    box-shadow: 0 18px 50px rgba(0,0,0,0.25);
+    backdrop-filter: blur(16px);
+    -webkit-backdrop-filter: blur(16px);
+}
+
+.profile-section h3 {
+    color: rgba(255, 255, 255, 0.92);
+    margin-bottom: 1.5rem;
+}
+
+.profile-form {
+    display: flex;
+    flex-direction: column;
+    gap: 1rem;
+}
+
+.form-group {
+    display: flex;
+    flex-direction: column;
+    gap: 0.5rem;
+}
+
+.form-group label {
+    font-weight: 500;
+    color: rgba(255, 255, 255, 0.78);
+}
+
+.form-group input {
+    padding: 0.9rem 1rem;
+    border: 1px solid rgba(255, 255, 255, 0.14);
+    border-radius: 14px;
+    font-size: 1rem;
+    background: rgba(0, 0, 0, 0.25);
+    color: rgba(255, 255, 255, 0.92);
+}
+
+.form-group input:focus {
+    outline: none;
+    border-color: rgba(10, 132, 255, 1);
+    box-shadow: 0 0 0 3px rgba(10, 132, 255, 0.25);
+}
+
+.profile-form button {
+    align-self: flex-start;
+    padding: 0.85rem 1.4rem;
+    background: linear-gradient(135deg, rgba(10, 132, 255, 1), rgba(255, 255, 255, 0.22));
+    color: #0b0c0f;
+    border: 1px solid rgba(255, 255, 255, 0.12);
+    border-radius: 14px;
+    cursor: pointer;
+    transition: transform 160ms ease, filter 160ms ease;
+}
+
+.profile-form button:hover {
+    transform: translateY(-1px);
+    filter: brightness(1.05);
+}
+
+.favorites-placeholder,
+.orders-placeholder {
+    padding: 14px 14px;
+    border-radius: 14px;
+    background: rgba(255, 255, 255, 0.04);
+    border: 1px solid rgba(255, 255, 255, 0.1);
+    color: rgba(255, 255, 255, 0.72);
+}
+
+/* --- Адаптивность sidebar --- */
+@media (max-width: 900px) {
+    .profile-sidebar {
+        width: 180px;
+        padding: 1rem 0.5rem 1.5rem 0.5rem;
+        margin-right: 1rem;
+    }
+}
+@media (max-width: 768px) {
+    .profile-container {
+        flex-direction: column;
+    }
+    .profile-sidebar {
+        width: 100%;
+        min-width: unset;
+        max-width: unset;
+        margin: 0 0 1rem 0;
+        flex-direction: row;
+        align-items: flex-start;
+        justify-content: flex-start;
+        padding: 1rem 0.5rem;
+        box-shadow: 0 2px 5px rgba(0,0,0,0.09);
+        border-radius: 10px;
+    }
+    .profile-header {
+        margin-bottom: 0;
+    }
+}
+@media (max-width: 500px) {
+    .profile-sidebar {
+        flex-direction: column;
+        align-items: stretch;
+        padding: 0.5rem 0.2rem;
+        border-radius: 8px;
+    }
+}
